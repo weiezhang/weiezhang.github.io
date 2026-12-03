@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 ## News
-* [Dec 2026] Our paper got the Best Paper Award at ALTA 2026. Congratulations to Nam Kha Nguyen!
+* [Dec 2026] Our paper got the Best Paper Award at ALTA 2026. Congratulations to Nam Kha Nguyen and Mong Yuan Sim!
 * [Dec 2026] A collaborative work has been accepted by AAAI 2027. Congratulations to Hui Zhang!
 * [Nov 2026] Our paper got the Best Student Paper Runner-up Award at ICDM 2026. Congratulations to Xiaoyang Li!
 * [Nov 2026] [ALTA 2026 program](https://alta2026.alta.asn.au/program/full) has been released. Looking forward to your attendance.  
