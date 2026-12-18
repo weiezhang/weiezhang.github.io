@@ -9,12 +9,13 @@ redirect_from:
 ---
 
 ## News
+* [Dec 2026] One paper has been accepted by ICLR 2027. Congratulations to Huanwei Xu (ARC LP supported). 
 * [Dec 2026] Our paper got the Best Paper Award at ALTA 2026. Congratulations to Nam Kha Nguyen and Mong Yuan Sim!
 * [Dec 2026] A collaborative work has been accepted by AAAI 2027. Congratulations to Hui Zhang!
 * [Nov 2026] Our paper got the Best Student Paper Runner-up Award at ICDM 2026. Congratulations to Xiaoyang Li!
 * [Nov 2026] [ALTA 2026 program](https://alta2026.alta.asn.au/program/full) has been released. Looking forward to your attendance.  
-* [Oct 2026] Honoured to be selected as Outstanding Senior Area Chair from EMNLP 2026.
-<!--  [Sep 2026] Two papers have been accpeted by EMNLP 2026 and one paper has been accpeted by ICDM 2026.  Congratulations to Nam Kha Nguyen, Xiaoyang Li and Mongyuan Sim. 
+<!-- [Oct 2026] Honoured to be selected as Outstanding Senior Area Chair from EMNLP 2026.
+ [Sep 2026] Two papers have been accpeted by EMNLP 2026 and one paper has been accpeted by ICDM 2026.  Congratulations to Nam Kha Nguyen, Xiaoyang Li and Mongyuan Sim. 
 [July 2026] Welcome to join [The Second Workshop on Evaluation for Multimodal Generation @ SIGIR'26](https://evalmg.github.io/).
  [July 2026] One paper has been accepted by ACM MM 2026. Congratulations to Zechao Sun.
 [May 2026] One paper has been accepted by ICML 2026. Congratulations to Liangwei Zheng (ARC DP supported).
